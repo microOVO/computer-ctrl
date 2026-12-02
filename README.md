@@ -1,6 +1,6 @@
 # Computer Ctrl
 
-**English** | [简体中文](./README.zh.md)
+[English](./README.en.md) | **简体中文**
 
 所有AI系统都能使用的computer-use。通过本地 MCP 或 JSON 查看窗口、获取截图、操作可访问控件和录制桌面。程序在目标电脑的当前图形会话中运行。
 
