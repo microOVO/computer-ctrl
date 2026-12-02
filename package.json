@@ -1,0 +1,41 @@
+{
+  "name": "@local/computer-ctrl",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Cross-platform computer use over MCP and JSON, with window screenshots and screen recording.",
+  "bin": {
+    "computer-ctrl": "computer.js"
+  },
+  "exports": {
+    ".": "./computer.js"
+  },
+  "scripts": {
+    "test:mcp": "node verify/test-mcp.mjs",
+    "test:protocol": "node verify/test-protocol.mjs"
+  },
+  "files": [
+    "mcp.js",
+    "computer.js",
+    "locale/*.json",
+    "docs",
+    "lib/pointer.ps1",
+    "lib/computer-tools.ps1",
+    "lib/computer-window.cs",
+    "lib/desktop.js",
+    "lib/linux-desktop.py",
+    "lib/macos-desktop.swift",
+    "lib/cu-protocol.ps1",
+    "lib/screen-recording.ps1",
+    "lib/recording-job.cs",
+    "lib/safety-check.ps1",
+    "verify",
+    "README.zh.md",
+    "README.en.md"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Computer Ctrl",
+    "description": "通过 MCP 或 JSON 查看本地桌面窗口、操作可访问控件，并按需录屏。",
+    "detail": "docs/DETAIL.md"
+  }
+}

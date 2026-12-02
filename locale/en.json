@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Computer Ctrl",
+    "description": "Inspect desktop windows, operate accessible controls, and record the screen over MCP or JSON.",
+    "detail": "docs/DETAIL.md"
+  }
+}
