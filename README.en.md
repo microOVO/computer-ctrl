@@ -1,6 +1,6 @@
 # Computer Ctrl
 
-Inspect desktop windows, take screenshots, operate accessible controls, and record the screen through local MCP or JSON.
+computer-use toolkit for any AI system.Inspect desktop windows, take screenshots, operate accessible controls, and record the screen through local MCP or JSON.
 
 ## Connect an AI client
 
